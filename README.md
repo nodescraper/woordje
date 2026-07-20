@@ -21,10 +21,6 @@
 
 </div>
 
-<!-- TODO: replace with a wide hero banner — e.g. 3 device mockups side by side (~2400×1200) -->
-<p align="center">
-  <img src="docs/screenshots/hero-banner.png" alt="Woordje on iPhone and web" width="100%" />
-</p>
 
 > [!NOTE]
 > This is a **public showcase repository**. It presents the project and its capabilities — the application source code is kept private. Everything below describes the shipping product.
