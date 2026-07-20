@@ -235,7 +235,7 @@ Built and maintained by **[@BalazsCsutar222855](https://github.com/BalazsCsutar2
 - App Store — [Woordje – Vocabulary Trainer](https://apps.apple.com/nl/app/woordje-vocabulary-trainer/id6785479736)
 - Chrome extension — [woordje Vocabulary Sync](https://chromewebstore.google.com/detail/woordje-vocabulary-sync/mkajpcplhccpniknfibhdgcdmeicemfj)
 
-Questions, feedback, or press: <!-- TODO: add a public contact email --> `hello@woordje.eu`
+Questions, feedback, or press: <!-- TODO: add a public contact email --> `nodescraper.dovco@passmail.com`
 
 ---
 
