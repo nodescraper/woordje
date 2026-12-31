@@ -1,0 +1,2001 @@
+word,translation,pos
+ik,I,pronoun
+je,you; your (informal),pronoun
+het,the; it,article; pronoun
+de,the,article
+dat,that,pronoun; conjunction
+een,a; an; one,article; numeral
+niet,not,adverb
+en,and,conjunction
+van,of; from,preposition
+wat,what; some,pronoun
+we,we,pronoun
+in,in,preposition
+ze,she; they; them,pronoun
+hij,he,pronoun
+te,to (before an infinitive); too,particle; adverb
+zijn,to be; his; its,verb; pronoun
+op,on,preposition
+maar,but; only; just,conjunction; adverb
+er,there; unstressed locative or existential pronoun,adverb; pronoun
+met,with,preposition
+voor,for; in front of; before,preposition
+die,"that, those; that, who",pronoun
+me,me,pronoun
+als,if; when; as; like,conjunction
+om,around; at; in order to,preposition; conjunction
+dit,this,pronoun
+mijn,my,pronoun
+aan,on; at; to,preposition
+u,you,pronoun
+dan,then; than,adverb; conjunction
+naar,to; towards,preposition
+hier,here,adverb
+zo,so,adverb
+jij,you,pronoun
+geen,no,pronoun
+nog,still,adverb
+ja,yes,interjection
+hem,him,pronoun
+wel,indeed; certainly; actually (context-dependent),adverb
+wil,will,noun
+hebben,to have,verb
+goed,good,noun; adjective
+haar,hair; her; her (poss),noun; pronoun
+nee,no,interjection
+hoe,how,adverb
+nu,now,adverb
+waar,true; where,adjective; adverb
+over,over; about,preposition
+ook,also,adverb
+doen,to do,verb
+uit,out of; from; off,preposition; adverb
+of,or,conjunction
+gaan,to go,verb
+mij,me,pronoun
+bij,at; near; with; bee,preposition; noun
+al,already; all; although,adverb; pronoun; conjunction
+ons,us; our,pronoun
+iets,something,pronoun
+daar,there,adverb
+jullie,you,pronoun
+waarom,why,adverb
+meer,lake,noun
+deze,"this, these",pronoun
+moeten,"to have to, must",verb
+laat,late,adjective
+kunnen,to be able,verb
+dus,so,adverb
+jou,you,pronoun
+wie,who,pronoun
+alles,everything,pronoun
+echt,real,adjective
+door,through,preposition
+alleen,alone,adverb
+toch,still; nevertheless; after all (context-dependent),adverb
+zien,to see,verb
+weg,road; gone,noun; adverb
+eens,once; sometime; ever,adverb
+man,man,noun
+misschien,maybe,adverb
+laten,to let,verb
+nooit,never,adverb
+terug,back,adverb
+mee,with,adverb
+niets,nothing,pronoun
+iemand,someone,pronoun
+toen,then; when,adverb; conjunction
+even,briefly; just; equally,adverb
+gewoon,"usual, normal",adjective
+weten,to know,verb
+komen,to come,verb
+nodig,necessary,adjective
+tot,until; up to,preposition
+worden,to become; to be (passive auxiliary),verb
+zeggen,to say,verb
+tijd,time,noun
+weer,weather; again,noun; adverb
+leven,life; to live,noun; verb
+twee,two,numeral
+net,"net; neat, tidy; just",noun; adjective; adverb
+tegen,"against, towards",preposition
+maken,to make; to repair,verb
+uw,your,pronoun
+omdat,because,conjunction
+kijk,look,noun
+heel,whole,adjective
+wij,we,pronoun
+altijd,always,adverb
+dood,death; dead,noun; adjective
+zeker,certain,adjective
+af,off,adverb
+jaar,year,noun
+hun,their; (to) them,pronoun
+dag,day; hello; goodbye,noun; interjection
+allemaal,all,adverb
+jouw,your,pronoun
+huis,house,noun
+vader,father,noun
+wacht,watch; guard,noun
+vrouw,woman,noun
+keer,"time, occasion",noun
+zoals,as,conjunction
+zij,she; they,pronoun
+dank,thanks,noun
+anders,otherwise,adverb
+willen,to want,verb
+zich,"herself, himself, itself, themselves",pronoun
+bedankt,thank you; thanks,interjection
+één,one,numeral
+erg,very,adverb
+praten,to talk,verb
+spijt,regret,noun
+geld,money,noun
+werk,work,noun
+iedereen,everyone,pronoun
+moeder,mother,noun
+niemand,nobody,pronoun
+vinden,to find,verb
+staat,state,noun
+gezien,considering,preposition
+niks,nothing,pronoun
+binnen,within,preposition
+zitten,to sit,verb
+zullen,will; shall,verb
+na,after,preposition
+helpen,to help,verb
+genoeg,enough,adverb
+vast,"fixed, certain",adjective
+elkaar,each other,pronoun
+uur,hour,noun
+klaar,ready,adjective
+leuk,nice,adjective
+natuurlijk,natural,adjective
+god,god,noun
+lang,"long, tall",adjective
+graag,"gladly, with pleasure",adverb
+hé,hey,interjection
+toe,towards,adverb
+drie,three,numeral
+alsjeblieft,please; here you are,interjection
+eerste,first,numeral
+krijgen,to get,verb
+zonder,without,preposition
+steeds,always,adverb
+hallo,hello,interjection
+houden,to hold,verb
+vertellen,to tell,verb
+idee,idea,noun
+geven,to give,verb
+achter,behind,preposition
+blijven,to remain,verb
+helemaal,completely,adverb
+mooi,nice,adjective
+onder,under,preposition
+kijken,to look,verb
+naam,name,noun
+auto,car,noun
+snel,fast,adjective
+ooit,one day,adverb
+vragen,to ask,verb
+paar,couple,noun
+wanneer,when,conjunction
+want,because,conjunction
+meneer,Mr,noun
+zorgen,to provide,verb
+vriend,friend,noun
+beetje,bit,noun
+gek,"fool, idiot; crazy",noun; adjective
+hand,hand,noun
+vraag,question,noun
+geweldig,great,adjective
+zelfs,even,adverb
+bang,"afraid, frightened",adjective
+nemen,to take,verb
+samen,together,adverb
+eten,food; to eat,noun; verb
+zelf,self,pronoun
+geleden,ago,adjective
+staan,to stand,verb
+jongen,boy,noun
+denken,to think,verb
+vandaag,today,adverb
+thuis,at home,adverb
+wereld,world,noun
+hen,them,pronoun
+eerst,first,adverb
+eigen,own,adjective
+zoon,son,noun
+gelijk,right; equal; just as,noun; adjective; conjunction
+buiten,outside,preposition
+morgen,morning; tomorrow,noun; adverb
+meisje,girl,noun
+probleem,problem,noun
+alsof,as if,conjunction
+geloof,"faith, religion",noun
+halen,to get,verb
+familie,family,noun
+hoop,hope; pile,noun
+politie,police,noun
+bijna,almost,adverb
+eigenlijk,actually,adverb
+werken,to work,verb
+horen,to hear,verb
+manier,way,noun
+zat,plenty,adverb
+precies,exact,adjective
+kind,child,noun
+orde,order,noun
+verder,further,adjective; adverb
+vroeg,early,adjective
+stop,stop,noun
+wachten,to wait,verb
+rustig,quiet,adjective
+hoofd,head,noun
+daarom,therefore,adverb
+soms,sometimes,adverb
+volgens,according to,preposition
+dagen,to summon; to dawn,verb
+kant,side,noun
+open,open,adjective
+zaak,case; business,noun
+blij,happy,adjective
+kans,chance,noun
+vanavond,tonight,adverb
+bel,bell,noun
+zoeken,to search,verb
+ding,thing,noun
+moment,"time, moment",noun
+best,best,adjective
+tussen,between,preposition
+plaats,place,noun
+pas,step; pass(port); only,noun; adverb
+vijf,five,numeral
+prima,excellent,adjective
+hulp,help,noun
+stad,"town, city",noun
+brengen,to bring,verb
+pijn,pain,noun
+slecht,bad,adjective
+geloven,to believe,verb
+eruit,out,adverb
+school,school,noun
+plan,plan,noun
+broer,brother,noun
+pak,suit; bunch,noun
+jezelf,yourself,pronoun
+kamer,room,noun
+spreken,to speak,verb
+juist,really; on the contrary,adverb
+heet,hot,adjective
+soort,kind of,noun
+haal,run off with,noun
+ergens,somewhere,adverb
+vier,four,numeral
+gebruiken,to use,verb
+proberen,to try,verb
+dokter,"doctor, GP",noun
+agent,policeman,noun
+later,"later, subsequent",adjective
+voordat,before,conjunction
+ogen,to look,verb
+vrij,free,adjective
+foto,photo,noun
+zodat,so that,conjunction
+dochter,daughter,noun
+plek,"place, spot",noun
+water,water,noun
+week,week,noun
+beginnen,to start,verb
+eerder,sooner,adverb
+mis,wrong,adverb
+deur,door,noun
+baby,baby,noun
+bellen,"to ring, to call",verb
+boven,above,preposition
+groot,big; great,adjective
+doden,to kill,verb
+stoppen,to stop,verb
+moeilijk,difficult,adjective
+sinds,since,preposition
+land,country,noun
+spelen,to play,verb
+hetzelfde,the same,pronoun
+mevrouw,madam,noun
+pakken,to take,verb
+druk,pressure; busy,noun; adjective
+verhaal,story,noun
+lekker,tasty,adjective
+schat,"treasure, dear",noun
+vergeten,to forget,verb
+gebeuren,to happen,verb
+ervan,of it,adverb
+waarschijnlijk,probably,adverb
+hoi,hi; hello,interjection
+mogelijk,possible,adjective
+bloed,blood,noun
+nacht,night,noun
+nieuws,news,noun
+bed,bed,noun
+lopen,to walk,verb
+gelukkig,happy,adjective
+waarheid,truth,noun
+reden,reason,noun
+papa,daddy,noun
+vermoorden,to murder,verb
+zorg,care; worry,noun
+dollar,dollar,noun
+bezig,busy,adjective
+voorbij,past,adjective
+terwijl,while,conjunction
+avond,evening,noun
+tien,ten,numeral
+schuld,debt; blame,noun
+veilig,safe,adjective
+redden,to save,verb
+hart,heart,noun
+duidelijk,clear,adjective
+stel,"set, couple",noun
+eraan,with it,adverb
+zes,six,numeral
+begin,start,noun
+vol,full,adjective
+vriendin,(female) friend; girlfriend,noun
+rond,round; around,noun; adjective; preposition
+baas,boss,noun
+moord,murder,noun
+ander,other,adjective
+klein,little,adjective
+fijn,nice,adjective
+lichaam,body,noun
+eerlijk,"honest, fair",adjective
+gezicht,face,noun
+ver,far,adjective
+wakker,awake,adjective
+zoiets,something,pronoun
+leren,to learn,verb
+telefoon,telephone,noun
+los,loose,adjective
+per,"by, per",preposition
+mama,mummy,noun
+nummer,number,noun
+fout,error; wrong,noun; adjective
+mogen,to be allowed,verb
+meteen,immediately,adverb
+slapen,to sleep,verb
+zeer,very,adverb
+dezelfde,same,pronoun
+liefde,love,noun
+alstublieft,please; here you are (formal),interjection
+deel,part,noun
+liggen,to lie,verb
+erop,on it,adverb
+vaak,often,adverb
+vallen,to fall,verb
+belangrijk,important,adjective
+sterven,to die,verb
+oud,old,adjective
+buurt,neighbourhood,noun
+langs,past,preposition
+rest,rest,noun
+drinken,to drink,verb
+team,team,noun
+beneden,"under, down",preposition
+vooruit,forward,adverb
+baan,job,noun
+dicht,closed,adjective
+inderdaad,indeed,adverb
+geval,case,noun
+zetten,to put,verb
+oorlog,war,noun
+mezelf,myself,pronoun
+tijdens,during,preposition
+kennen,to know,verb
+geluk,"happiness, luck",noun
+wapen,weapon,noun
+kop,head; cup,noun
+vertrouwen,trust; to trust,noun; verb
+rust,rest,noun
+mond,mouth,noun
+elk,each,pronoun
+betalen,to pay,verb
+recht,right; straight,noun; adjective
+kantoor,office,noun
+gegeven,"fact, data",noun
+ermee,with it,adverb
+overal,everywhere,adverb
+daarna,afterwards,adverb
+tweede,second,numeral
+onderzoek,research,noun
+welkom,welcome,adjective
+hard,hard,adjective
+liever,rather,adverb
+bewijs,proof,noun
+vanaf,from,preposition
+aardig,nice,adjective
+stuk,piece,noun
+woord,word,noun
+veranderen,to change,verb
+zin,sentence; sense,noun
+straks,later,adverb
+vent,"fellow, bloke",noun
+zus,sister,noun
+haat,hate,noun
+vandaan,from,adverb
+zichzelf,"herself, himself, itself, yourself, themselves",pronoun
+nieuw,new,adjective
+ontmoeten,to meet,verb
+pap,porridge,noun
+nergens,nowhere,adverb
+kwaad,evil; angry; evil,noun; adjective
+erin,in it,adverb
+ervoor,for it,adverb
+kerel,guy,noun
+gisteren,yesterday,adverb
+miljoen,million,numeral; noun
+film,film,noun
+antwoord,answer,noun
+noemen,to name,verb
+informatie,information,noun
+boek,book,noun
+stil,silent,adjective
+kapitein,captain,noun
+kwijt,lost,adjective
+enkel,"ankle; a few, a single",noun; pronoun
+boos,angry,adjective
+licht,light,noun; adjective
+persoon,person,noun
+beschermen,to protect,verb
+ziekenhuis,hospital,noun
+gevoel,feeling,noun
+voorzichtig,careful,adjective
+hond,dog,noun
+rijden,to drive,verb
+eindelijk,finally,adverb
+aarde,earth,noun
+normaal,normal,adjective
+grappig,funny,adjective
+voelen,to feel,verb
+moordenaar,"murderer, killer",noun
+mens,human,noun
+president,president,noun
+nogal,rather,adverb
+gevangenis,prison,noun
+degene,"the one, those",pronoun
+prachtig,wonderful,adjective
+kopen,to buy,verb
+vechten,to fight,verb
+punt,full stop; item; point,noun
+vreemd,"strange, foreign",adjective
+trouwen,to marry,verb
+contact,contact,noun
+verkeerd,wrong,adjective
+koffie,coffee,noun
+schip,ship,noun
+ziek,ill,adjective
+plezier,pleasure,noun
+einde,end,noun
+stap,step,noun
+advocaat,lawyer,noun
+erbij,there,adverb
+gang,corridor,noun
+heer,gentleman,noun
+opnieuw,again,adverb
+serieus,serious,adjective
+zomaar,just,adverb
+pardon,pardon,noun
+controle,control,noun
+daarmee,with it,adverb
+spel,game,noun
+perfect,perfect,adjective
+stellen,to put,verb
+koning,king,noun
+grond,ground,noun
+waard,worth,adjective
+winnen,to win,verb
+nadat,after,conjunction
+gebruik,use,noun
+naartoe,to there,adverb
+begrijpen,to understand,verb
+acht,eight,numeral
+verliezen,to lose,verb
+lucht,air,noun
+verlaten,to leave,verb
+seks,sex,noun
+schieten,to shoot,verb
+toekomst,future,noun
+behalve,except,conjunction
+slim,"smart, clever",adjective
+stuur,"steering wheel, handlebars",noun
+leger,army,noun
+zeven,seven,numeral
+half,half,adjective
+trots,pride; proud,noun; adjective
+geheim,secret,noun; adjective
+ongeveer,about,adverb
+sommige,some,pronoun
+makkelijk,easy,adjective
+kracht,strength,noun
+tenminste,at least,adverb
+ongeluk,accident,noun
+frank,frank,noun
+zodra,"once, as soon as",conjunction
+slechts,only,adverb
+lief,beloved; nice,noun; adjective
+relatie,relation,noun
+trek,appetite,noun
+afgelopen,last,adjective
+val,fall,noun
+volgen,to follow,verb
+bekend,(well-)known,adjective
+bewijzen,to prove,verb
+via,through,preposition
+oom,uncle,noun
+loop,course,noun
+lijken,to seem,verb
+sturen,to send,verb
+men,"one, you",pronoun
+slachtoffer,victim,noun
+maand,month,noun
+onzin,nonsense,noun
+meid,girl,noun
+idioot,idiot,adjective
+dienst,service,noun
+erover,about,adverb
+feest,party,noun
+vreselijk,terrible,adjective
+gevaar,danger,noun
+wonen,to live,verb
+succes,success,noun
+vertrekken,to leave,verb
+muziek,music,noun
+raar,strange,adjective
+slaap,sleep,noun
+absoluut,absolute,adjective
+ruimte,space,noun
+ieder,each,pronoun
+schuldig,guilty,adjective
+luisteren,to listen,verb
+sterk,strong,adjective
+omhoog,up,adverb
+totdat,until,conjunction
+afspraak,appointment,noun
+lezen,to read,verb
+vanwege,because of,preposition
+hemel,sky,noun
+tenzij,unless,conjunction
+gisteravond,last night,adverb
+ene,"a, one",pronoun
+naast,next to,preposition
+vooral,especially,adverb
+fantastisch,fantastic,adjective
+trouwens,anyway,adverb
+bank,"bank; bench, sofa",noun
+pistool,pistol,noun
+bedrijf,business,noun
+blijkbaar,apparently,adverb
+camera,camera,noun
+verkopen,to sell,verb
+zolang,as long as,adverb
+straat,street,noun
+geest,"mind, spirit",noun
+vuur,fire,noun
+hotel,hotel,noun
+droom,dream,noun
+verliefd,in love,adjective
+jammer,a pity,adjective
+rug,back,noun
+vertaling,translation,noun
+slaan,to hit,verb
+doel,goal,noun
+meter,metre,noun
+gevaarlijk,dangerous,adjective
+lijst,list,noun
+schelen,to care,verb
+dragen,to carry,verb
+stom,stupid,adjective
+jong,young,adjective
+zover,so far,adverb
+kleren,clothes,noun
+gesprek,conversation,noun
+welk,which,pronoun
+prijs,price,noun
+voorstellen,to propose,verb
+huwelijk,marriage,noun
+missen,"to miss, to lack",verb
+schrijven,to write,verb
+groep,group,noun
+herinneren,to remember,verb
+vliegtuig,plane,noun
+onderweg,on the way,adverb
+delen,to share,verb
+daarvoor,"therefore, for that",adverb
+shit,shit,noun
+trekken,to draw,verb
+zak,bag,noun
+vanuit,from,preposition
+stem,voice; vote,noun
+gezin,family,noun
+keuze,choice,noun
+raken,"to touch, to hit",verb
+direct,immediate,adjective
+boot,boat,noun
+dom,stupid,adjective
+verleden,"past; past, last",noun; adjective
+situatie,situation,noun
+moe,tired,adjective
+deal,deal,noun
+tafel,table,noun
+band,bond,noun
+generaal,general,noun
+reis,"trip, journey",noun
+partner,partner,noun
+raad,advice,noun
+honger,hunger,noun
+gebouw,building,noun
+zwaar,heavy,adjective
+gast,guest,noun
+geboren,born,adjective
+rechter,judge,noun
+bureau,desk,noun
+macht,power,noun
+derde,third,numeral
+regel,rule,noun
+ruzie,"quarrel, row",noun
+oma,grandma,noun
+dronken,drunk,adjective
+vliegen,to fly,verb
+koud,cold,adjective
+regelen,"to regulate, to arrange",verb
+bericht,message,noun
+vlucht,flight; escape,noun
+moeite,difficulty,noun
+hel,hell,noun
+dame,lady,noun
+oog,eye,noun
+dansen,to dance,verb
+teken,sign,noun
+onmogelijk,impossible,adjective
+helaas,unfortunately,adverb
+arm,arm; poor,noun; adjective
+show,show,noun
+lachen,to laugh,verb
+leggen,to put,verb
+sleutel,key,noun
+wet,law,noun
+aantal,number,noun
+extra,additional,adjective
+leiden,to lead,verb
+lijk,corpse,noun
+kapot,broken,adjective
+uiteindelijk,final,adjective
+kaart,map,noun
+kerk,church,noun
+brand,fire,noun
+plannen,to plan,verb
+lastig,difficult,adjective
+negen,nine,numeral
+gebied,area,noun
+eind,end,noun
+operatie,operation,noun
+diep,deep,adjective
+persoonlijk,personal,adjective
+liegen,to lie,verb
+zwanger,pregnant,adjective
+club,club,noun
+respect,esteem,noun
+steek,"stitch, twinge",noun
+waarvoor,what for,adverb
+missie,mission,noun
+cool,cool,adjective
+zon,sun,noun
+kost,cost(s),noun
+paard,horse,noun
+waarop,on which,adverb
+maat,size; rhythm; mate,noun
+brief,letter,noun
+raak,"home, telling",adjective
+rijk,"state (kingdom, empire); rich",noun; adjective
+rij,row,noun
+risico,risk,noun
+meestal,mostly,adverb
+getuige,witness,noun
+kwalijk,"evil, bad",adjective
+bar,bar,noun
+hoeven,to need (to),verb
+midden,middle; in the middle of,noun; adverb
+hopelijk,hopefully,adverb
+lijn,line,noun
+eer,honour; before,noun; conjunction
+zuster,sister,noun
+bal,ball,noun
+aanval,attack,noun
+aandacht,attention,noun
+kiezen,to choose,verb
+adres,address,noun
+zee,sea,noun
+hoog,high,adjective
+bevel,command,noun
+wedstrijd,match,noun
+sluiten,to close,verb
+daarvan,"thereof, from that",adverb
+volledig,full,adjective
+rot,"rotten; rotten, awful",adjective
+les,lesson,noun
+ziel,soul,noun
+interessant,interesting,adjective
+slag,blow,noun
+zelfmoord,suicide,noun
+computer,computer,noun
+planeet,planet,noun
+bereiken,to reach,verb
+uitleggen,to explain,verb
+laatst,last,adjective
+winkel,shop,noun
+wagen,car; to risk,noun; verb
+angst,fear,noun
+muur,wall,noun
+leeg,empty,adjective
+bezoek,visit,noun
+stelen,to steal,verb
+positie,position,noun
+bekijken,to look at,verb
+helft,half,noun
+warm,hot,adjective
+vanmorgen,this morning,adverb
+park,park,noun
+heerlijk,lovely,adjective
+rennen,to run,verb
+gewond,injured,adjective
+volk,people,noun
+kort,short,adjective
+onderzoeken,to investigate,verb
+haast,almost,adverb
+dromen,to dream,verb
+systeem,system,noun
+meester,master,noun
+kont,bottom,noun
+enig,only,adjective; pronoun
+tante,aunt,noun
+bewegen,to move,verb
+neus,nose,noun
+broek,trousers,noun
+verklaring,statement,noun
+verdienen,to earn,verb
+vijand,enemy,noun
+verrassing,surprise,noun
+sla,lettuce,noun
+geschiedenis,history,noun
+erachter,"behind (it, them)",adverb
+lul,dick,noun
+bezorgd,concerned,adjective
+hoogte,height,noun
+vrede,peace,noun
+zagen,to saw,verb
+bus,bus,noun
+belachelijk,ridiculous,adjective
+raam,window,noun
+wijn,wine,noun
+mes,knife,noun
+weggaan,to leave,verb
+weekend,weekend,noun
+getuigen,to witness,verb
+bom,bomb,noun
+inspecteur,inspector,noun
+spoor,trace; track,noun
+held,hero,noun
+waarvan,whose,adverb
+tas,bag,noun
+thee,tea,noun
+overleven,to survive,verb
+meenemen,to take,verb
+nek,neck,noun
+gevecht,fight,noun
+bestaan,existence; to exist,noun; verb
+ongelooflijk,incredible,adjective
+ring,ring,noun
+donker,dark,adjective
+links,left; left-wing,adjective
+dichtbij,close,adverb
+bereid,"prepared, ready",adjective
+feit,fact,noun
+professor,professor,noun
+verschil,difference,noun
+collega,colleague,noun
+spul,"stuff, things",noun
+boeken,to book,verb
+alweer,again,adverb
+rekening,bill,noun
+beslissing,decision,noun
+verlies,loss,noun
+been,leg,noun
+verjaardag,birthday,noun
+lift,lift,noun
+koningin,queen,noun
+levend,"living, alive",adjective
+waarmee,with which,adverb
+trein,train,noun
+monster,monster; sample,noun
+sporen,to travel by train,verb
+opa,grandpa,noun
+zingen,to sing,verb
+lot,fate,noun
+richting,direction,noun
+knap,"good-looking; smart, clever, able",adjective
+duren,to last,verb
+speciaal,special,adjective
+boord,collar,noun
+vannacht,"tonight, last night",adverb
+ijs,ice,noun
+beurt,turn,noun
+koop,buy,noun
+appartement,apartment,noun
+cel,cell,noun
+begraven,to bury,verb
+indruk,impression,noun
+vlees,meat,noun
+strijd,battle,noun
+ochtend,morning,noun
+keuken,kitchen,noun
+energie,energy,noun
+vernietigen,to destroy,verb
+geregeld,regularly,adverb
+plaatsen,to place,verb
+last,load,noun
+bedanken,to thank,verb
+ophouden,to stop,verb
+hangen,to hang,verb
+kennis,knowledge; acquantaince,noun
+patiënt,patient,noun
+basis,basis,noun
+kat,cat,noun
+glas,glass,noun
+dankzij,thanks to,preposition
+dader,"perpetrator, offender",noun
+zwart,black,adjective
+adem,breath,noun
+boodschap,"message; purchase, shopping",noun
+grap,joke,noun
+bos,forest; bunch,noun
+werkelijk,real,adjective
+huilen,to cry,verb
+jurk,dress,noun
+veiligheid,safety,noun
+hoek,corner,noun
+hiermee,herewith,adverb
+afstand,distance,noun
+kilometer,kilometre,noun
+regering,government,noun
+stoel,chair,noun
+onschuldig,innocent,adjective
+kogel,bullet,noun
+vlak,plane; right,noun; adverb
+waarin,wherein,adverb
+voet,foot,noun
+ontsnappen,to escape,verb
+gooien,to throw,verb
+rechts,right; right-wing,adjective
+ineens,suddenly,adverb
+test,test,noun
+toestemming,permission,noun
+wraak,revenge,noun
+breken,to break,verb
+rol,role,noun
+opschieten,to hurry up,verb
+kalm,calm,adjective
+goud,gold,noun
+verantwoordelijk,responsible,adjective
+enorm,enormous,adjective
+bespreken,to discuss,verb
+ervaring,experience,noun
+soldaat,soldier,noun
+totaal,total,noun; adjective
+gratis,free,adjective
+eiland,island,noun
+beeld,statue,noun
+passen,to suit,verb
+leeftijd,age,noun
+doorgaan,to continue,verb
+tekenen,to draw,verb
+boom,tree,noun
+uitzoeken,"to select, to choose",verb
+dak,roof,noun
+lunch,lunch,noun
+schoon,clean,adjective
+controleren,to check,verb
+schoot,lap,noun
+eraf,off,adverb
+achteruit,backwards,adverb
+dorp,village,noun
+dossier,file,noun
+code,code,noun
+vieren,to celebrate,verb
+geluid,sound,noun
+homo,gay,noun
+verschrikkelijk,terrible,adjective
+bier,beer,noun
+hoelang,how long,adverb
+eenmaal,just; once,adverb
+simpel,simple,adjective
+gat,hole,noun
+ouder,parent,noun
+wens,wish,noun
+toevallig,accidental,adjective
+leiding,leadership,noun
+bouwen,to build,verb
+restaurant,restaurant,noun
+toegang,access,noun
+verbergen,to hide,verb
+taak,task,noun
+misdaad,crime,noun
+nadenken,to think,verb
+vakantie,holiday,noun
+behoorlijk,"decent, considerable",adjective
+video,video,noun
+draaien,to turn,verb
+vertrek,departure,noun
+slot,lock,noun
+proces,trial,noun
+opdracht,task,noun
+programma,"programme, program",noun
+leider,leader,noun
+actie,action,noun
+waardoor,as a result of which,adverb
+antwoorden,to answer,verb
+vorm,form,noun
+directeur,director,noun
+cliënt,client,noun
+advies,advice,noun
+hoewel,although,conjunction
+volwassen,adult,adjective
+radio,radio,noun
+aangenaam,pleasant,adjective
+maan,moon,noun
+gemakkelijk,easy,adjective
+klas,class,noun
+krant,newspaper,noun
+kosten,cost(s); to cost,noun; verb
+langzaam,slow,adjective
+procent,per cent,noun
+mist,fog,noun
+pad,path; toad,noun
+vrijheid,freedom,noun
+verdwijnen,to disappear,verb
+beweging,movement,noun
+twijfel,doubt,noun
+neef,"nephew, cousin",noun
+gemeen,mean,adjective
+fles,bottle,noun
+dol,crazy,adjective
+vis,fish,noun
+waarover,about which,adverb
+rood,red,adjective
+hersenen,brain,noun
+taxi,taxi,noun
+voorkomen,to occur; to prevent,verb
+binnenkort,shortly,adverb
+doos,box,noun
+terecht,"correct, deserved",adjective
+mening,opinion,noun
+geweer,gun,noun
+bezit,possession,noun
+top,top,noun
+wonder,miracle,noun
+vergeven,to forgive,verb
+hopen,to hope,verb
+ophalen,to collect; to pull up,verb
+wind,wind,noun
+oplossen,to solve,verb
+jaloers,jealous,adjective
+onmiddellijk,immediate,adjective
+gedrag,behaviour,noun
+stemmen,to vote,verb
+ontbijt,breakfast,noun
+ontvangen,to receive,verb
+rivier,river,noun
+twaalf,twelve,numeral
+voedsel,food,noun
+gauw,"soon, quickly",adverb
+keren,to turn,verb
+chef,manager,noun
+minuut,minute,noun
+verraden,to betray,verb
+geweld,violence,noun
+akkoord,agreement; chord,noun
+tonen,to show,verb
+verband,link; bandage,noun
+brug,bridge,noun
+jas,coat,noun
+trap,stairs,noun
+aanvallen,to attack,verb
+leer,leather; doctrine,noun
+opnemen,to record,verb
+schade,damage,noun
+bijzonder,special,adjective
+huid,skin,noun
+zakken,to drop; to fail,verb
+openen,to open,verb
+arts,physician,noun
+hoer,whore,noun
+echtgenoot,husband,noun
+bedoeling,intention,noun
+trouw,faith(fulness); faithful,noun; adjective
+bedenken,to think (up),verb
+tegenhouden,to stop,verb
+engels,English,noun; adjective
+start,start,noun
+burgemeester,mayor,noun
+officier,officer,noun
+kussen,pillow; to kiss,noun; verb
+ster,star,noun
+wezen,being,noun
+zomer,summer,noun
+eigenaar,owner,noun
+motor,"engine, motorcycle",noun
+universiteit,university,noun
+kus,kiss,noun
+betekenen,to mean,verb
+publiek,public,noun; adjective
+carrière,career,noun
+rapport,report,noun
+super,super,adjective
+opeens,suddenly,adverb
+beest,beast,noun
+kamp,camp,noun
+steun,support,noun
+afdeling,department,noun
+honderd,hundred,numeral
+vorig,previous,adjective
+rook,smoke,noun
+boel,lot,noun
+strand,beach,noun
+oplossing,solution,noun
+type,type,noun
+rusten,to rest,verb
+wellicht,"possibly, perhaps",adverb
+genaamd,called,adjective
+terugkomen,to return,verb
+voeren,"to have, to carry out",verb
+nauwelijks,hardly,adverb
+bad,bath,noun
+bieden,to offer,verb
+duivel,devil,noun
+overkomen,to happen to,verb
+pond,pound,noun
+gedoe,hassle,noun
+nerveus,nervous,adjective
+locatie,location,noun
+blik,look,noun
+twintig,twenty,numeral
+klant,customer,noun
+post,post,noun
+springen,to jump,verb
+lach,"laugh, smile",noun
+zwak,weak,adjective
+ziekte,disease,noun
+toilet,toilet,noun
+steen,stone,noun
+logisch,logical,adjective
+landen,to land,verb
+verwachten,to expect,verb
+dankbaar,grateful,adjective
+duizend,thousand,numeral
+jury,jury,noun
+verslaan,to defeat,verb
+vangen,to catch,verb
+testen,to test,verb
+grens,border,noun
+paniek,panic,noun
+nogmaals,again,adverb
+steken,to stab; to put,verb
+theorie,theory,noun
+kleur,colour,noun
+prins,prince,noun
+vissen,to fish,verb
+bron,source,noun
+lid,member,noun
+drank,drink,noun
+vergadering,meeting,noun
+ondanks,in spite of,preposition
+machine,machine,noun
+signaal,signal,noun
+lijden,to suffer,verb
+stappen,to step,verb
+eeuwig,eternal,adjective
+dik,thick,adjective
+verkoop,sale,noun
+rechtbank,court,noun
+genezen,to cure,verb
+begrafenis,funeral,noun
+veld,field,noun
+straf,punishment; hard,noun; adjective
+laag,layer; low,noun; adjective
+schot,shot,noun
+neuken,to screw,verb
+jagen,to hunt,verb
+tevreden,satisfied,adjective
+taart,cake,noun
+flat,flat,noun
+afmaken,to finish,verb
+vriendelijk,friendly,adjective
+vluchten,to flee,verb
+pers,press (journalists); press,noun
+project,project,noun
+belang,importance,noun
+lukken,to succeed,verb
+prinses,princess,noun
+aandoen,to cause; to put on,verb
+bende,gang,noun
+ernstig,serious,adjective
+gezond,healthy,adjective
+arresteren,to arrest,verb
+tuin,garden,noun
+opstaan,to stand up,verb
+vrijdag,Friday,noun
+kunst,art,noun
+afscheid,"farewell, goodbye",noun
+minister,minister,noun
+coach,coach,noun
+kelder,basement,noun
+gezelschap,company,noun
+bijvoorbeeld,for example,adverb
+compleet,complete,adjective
+duur,duration; expensive,noun; adjective
+eng,scary,adjective
+toeval,coincidence,noun
+hiervan,of this,adverb
+melk,milk,noun
+lui,people; lazy,noun; adjective
+genieten,to enjoy,verb
+aannemen,to assume,verb
+uitstekend,excellent,adjective
+tegenover,"opposite, against",preposition
+lenen,to borrow; to lend,verb
+moed,courage,noun
+vergissing,mistake,noun
+toon,tone,noun
+broeder,brother,noun
+reizen,to travel,verb
+ruim,spacious,adjective
+gedachte,thought,noun
+saai,boring,adjective
+roken,to smoke,verb
+gaaf,intact; great,adjective
+tegenwoordig,nowadays,adverb
+kwestie,"question, issue",noun
+opzij,aside,adverb
+omgeving,"environment, surroundings",noun
+kip,chicken,noun
+vanochtend,this morning,adverb
+kast,cupboard,noun
+officieel,official,adjective
+aanbod,offer,noun
+menselijk,human,adjective
+contract,contract,noun
+flink,significant,adjective
+genoegen,pleasure,noun
+senator,senator,noun
+internet,internet,noun
+vloer,floor,noun
+zwemmen,to swim,verb
+ontslag,"resignation, dismissal",noun
+borst,chest,noun
+schreeuwen,to shout,verb
+vasthouden,to hold,verb
+behandelen,to treat,verb
+berg,mountain,noun
+noorden,north,noun
+opgeven,to give; to give up,verb
+bepaald,certain,adjective
+daardoor,therefore,adverb
+heus,real,adjective
+koken,to cook,verb
+eenvoudig,simple,adjective
+hiervoor,for this,adverb
+tent,tent,noun
+pauze,"break, half-time",noun
+raden,to guess,verb
+roepen,to call,verb
+bek,mouth,noun
+alarm,alarm,noun
+vervangen,to replace,verb
+interesse,interest,noun
+talent,talent,noun
+kanker,cancer,noun
+aangezien,since,conjunction
+beslissen,to decide,verb
+cadeau,gift,noun
+kerst,Christmas,noun
+invloed,influence,noun
+geheugen,memory,noun
+station,station,noun
+doorheen,through,preposition
+vogel,bird,noun
+verantwoordelijkheid,responsibility,noun
+diner,dinner,noun
+besluit,decision,noun
+vlug,quick,adjective
+verstand,head,noun
+juffrouw,lady; teacher,noun
+bescherming,protection,noun
+stilte,silence,noun
+bak,container,noun
+erom,around it,adverb
+papier,paper,noun
+zojuist,just (now),adverb
+kilo,kilo,noun
+vormen,to form,verb
+storm,storm,noun
+hoed,hat,noun
+leugen,lie,noun
+beslist,"decisive, resolute",adjective
+ontdekken,to discover,verb
+eenheid,"unit, unity",noun
+overtuigen,to convince,verb
+verzoek,request,noun
+toegeven,to admit,verb
+cent,cent,noun
+garage,garage,noun
+vrees,fear,noun
+slaapkamer,bedroom,noun
+vandoor,"off, away",adverb
+wit,white,adjective
+bezoeken,to visit,verb
+politiek,politics; political,noun; adjective
+mogelijkheid,possibility,noun
+verdomd,damn(ed),adjective
+vervelend,annoying,adjective
+rekenen,to count,verb
+klap,blow,noun
+aanbieden,to offer,verb
+streek,region; trick,noun
+zaterdag,Saturday,noun
+zicht,view,noun
+elf,eleven,numeral
+reactie,reaction,noun
+blauw,blue,adjective
+schoonheid,beauty,noun
+klus,job,noun
+verandering,change,noun
+accepteren,to accept,verb
+aankomen,to arrive,verb
+verhuizen,to move (house),verb
+waarde,value,noun
+troep,army; mess,noun
+kust,coast,noun
+graf,grave,noun
+dans,dance,noun
+verdediging,defence,noun
+bleek,pale,adjective
+taal,language,noun
+dier,animal,noun
+aanklacht,"charge, complaint",noun
+overheid,government,noun
+lossen,to unload,verb
+uiteraard,"of course, naturally",adverb
+gerust,calm,adjective
+manager,manager,noun
+verdedigen,to defend,verb
+westen,west,noun
+amper,barely,adverb
+stal,stable,noun
+job,job,noun
+niveau,level,noun
+binnenkomen,to enter,verb
+poging,attempt,noun
+stroom,flow; stream; electricity,noun
+wetenschap,science,noun
+momenteel,currently,adverb
+vals,false,adjective
+keel,throat,noun
+schepen,local councillor,noun
+gouden,gold,adjective
+blind,blind,adjective
+achterlaten,to leave behind,verb
+voordeel,advantage,noun
+geduld,patience,noun
+eeuw,century,noun
+snelheid,speed,noun
+rotzooi,"junk, mess",noun
+bidden,to pray,verb
+natuur,nature,noun
+wijs,wise,adjective
+buik,belly,noun
+vinger,finger,noun
+virus,virus,noun
+plus,plus,adverb
+personeel,staff,noun
+commissaris,commissioner,noun
+zuiden,south,noun
+badkamer,bathroom,noun
+stof,dust,noun
+zondag,Sunday,noun
+smaak,taste,noun
+aanwezig,present,adjective
+leraar,teacher,noun
+maandag,Monday,noun
+woede,rage,noun
+studeren,to study,verb
+kleding,clothing,noun
+eindigen,to end,verb
+groeien,to grow,verb
+piloot,pilot,noun
+verslag,report,noun
+ex,ex,noun
+daarbij,"with it, besides",adverb
+waarschuwen,to warn,verb
+melden,to report,verb
+oceaan,ocean,noun
+gas,gas,noun
+voorlopig,provisional,adjective
+privé,private,adjective
+voren,forward,adverb
+koffer,suitcase,noun
+zonde,sin,noun
+naakt,"nude, naked",adjective
+plegen,to commit,verb
+excuus,excuse,noun
+dienen,to serve (as),verb
+haten,to hate,verb
+boerderij,farm,noun
+bord,plate,noun
+herstellen,to recover,verb
+wc,toilet,noun
+ernaar,"to it, at it, after it",adverb
+behandeling,treatment,noun
+tong,tongue,noun
+vanmiddag,this afternoon,adverb
+ruil,exchange,noun
+verklaren,to explain,verb
+tegelijk,at the same time,adverb
+champagne,champagne,noun
+chauffeur,driver,noun
+wensen,to wish,verb
+eenzaam,lonely,adjective
+wegens,because of,preposition
+voorstel,proposal,noun
+gouverneur,governor,noun
+graven,to dig,verb
+terrein,ground,noun
+ontmoeting,meeting,noun
+handel,trade,noun
+ademen,to breathe,verb
+zwijgen,to keep silent about,verb
+horloge,watch,noun
+ronde,round,noun
+daarover,about it,adverb
+pot,pot,noun
+pensioen,pension,noun
+vrolijk,"cheerful, merry",adjective
+poort,gate,noun
+gunst,favour,noun
+artikel,"article; product, object",noun
+overval,raid,noun
+netjes,neat(ly),adverb
+aanraken,to touch,verb
+reputatie,reputation,noun
+brood,bread,noun
+partij,party,noun
+verstoppen,to hide,verb
+komst,advent,noun
+verdieping,floor,noun
+dief,thief,noun
+voorbeeld,example,noun
+dichter,poet,noun
+geur,odour,noun
+vliegveld,airport,noun
+markt,market,noun
+centrum,centre,noun
+beer,bear,noun
+ontzettend,"tremendous, terrible",adjective
+minstens,at least,adverb
+whisky,whisky,noun
+stenen,stone,adjective
+gezondheid,health,noun
+wijze,way,noun
+haven,harbour,noun
+huur,rent,noun
+plicht,duty,noun
+assistent,assistant,noun
+omgaan,to handle,verb
+fan,fan,noun
+materiaal,material,noun
+hartelijk,warm,adjective
+onszelf,ourselves,pronoun
+bevelen,"to order, to command",verb
+priester,priest,noun
+kloppen,"to knock, to beat",verb
+kaas,cheese,noun
+opzoeken,to visit,verb
+schrikken,to be frightened,verb
+daarin,therein,adverb
+optreden,"action, performance; to appear",noun; verb
+april,April,noun
+beroep,profession,noun
+motief,motive,noun
+verderop,further down,adverb
+jacht,hunt(ing); yacht,noun
+jeugd,youth,noun
+scheiden,to separate,verb
+engel,angel,noun
+doei,bye,interjection
+toestand,state,noun
+technologie,technology,noun
+lichten,to lift,verb
+bovendien,also,adverb
+bewaren,to keep,verb
+belofte,promise,noun
+vriendschap,friendship,noun
+medelijden,pity,noun
+ramp,disaster,noun
+verzet,resistance,noun
+steunen,to support,verb
+wolf,wolf,noun
+dwars,diagonal,adjective
+oefenen,"to practise, to exercise",verb
+bezwaar,objection,noun
+bevestigen,to confirm,verb
+wijzen,to point,verb
+nachtmerrie,nightmare,noun
+groen,green,adjective
+zwembad,swimming pool,noun
+verdriet,sadness,noun
+winter,winter,noun
+geheel,whole,noun; adjective
+min,minus,adverb
+mobiel,mobile,adjective
+koers,rate,noun
+nat,wet,adjective
+hierin,in this,adverb
+uniform,uniform,noun
+wild,wild,adjective
+regen,rain,noun
+bepalen,to determine,verb
+voldoende,sufficient,adjective
+samenwerken,to collaborate,verb
+klok,clock,noun
+ruiken,to smell,verb
+gemeenschap,community,noun
+redelijk,reasonable,adjective
+echter,however,adverb
+overwinning,victory,noun
+onderwerp,topic,noun
+olie,oil,noun
+bewust,"conscious, aware",adjective
+tellen,to count,verb
+seconde,second,noun
+groeten,to greet,verb
+maag,stomach,noun
+beantwoorden,to answer,verb
+allerlei,all kinds of,pronoun
+wandelen,to walk,verb
+waarschuwing,warning,noun
+kist,chest,noun
+training,"training, practice",noun
+race,race,noun
+gedeelte,section,noun
+wassen,to wash,verb
+ophangen,to hang,verb
+douche,shower,noun
+reageren,to react,verb
+alcohol,alcohol,noun
+sprong,jump,noun
+model,model; model (person),noun
+data,data,noun
+oor,ear,noun
+noch,nor,conjunction
+meedoen,to participate,verb
+winst,profit,noun
+lijf,body,noun
+middag,afternoon,noun
+onthouden,to remember,verb
+daarop,on it,adverb
+identiteit,identity,noun
+crimineel,criminal,noun; adjective
+openbaar,public,adjective
+zowel,both,adverb
+media,media,noun
+explosie,explosion,noun
+indrukwekkend,impressive,adjective
+plotseling,sudden,adjective
+hekel,dislike,noun
+ingewikkeld,complicated,adjective
+lied,song,noun
+besef,understanding,noun
+spiegel,mirror,noun
+onlangs,recently,adverb
+stand,position; score,noun
+woestijn,desert,noun
+gezellig,"enjoyable, cosy",adjective
+seizoen,season,noun
+pagina,page,noun
+frans,French,noun; adjective
+bril,(pair of) glasses,noun
+spannend,exciting,adjective
+mensheid,humankind,noun
+herinnering,memory,noun
+pop,doll,noun
+zielig,pathetic,adjective
+hal,hall,noun
+letterlijk,literal,adjective
+route,route,noun
+smerig,dirty,adjective
+verwijderen,to remove,verb
+uitzien,to look,verb
+hierover,about this,adverb
+burger,citizen,noun
+bedreiging,threat,noun
+vlakbij,close,adverb
+ontslaan,"to dismiss, to fire",verb
+verzamelen,to collect,verb
+jongeman,young man,noun
+huiswerk,homework,noun
+lelijk,ugly,adjective
+verbaasd,"surprised, amazed",adjective
+vuil,dirt,adjective
+ondertussen,meanwhile,adverb
+verplaatsen,to move,verb
+onderdeel,part,noun
+starten,to start,verb
+scheiding,"separation, divorce",noun
+snijden,"to cut, to slice",verb
+touw,rope,noun
+zijde,side,noun
+ellende,misery,noun
+klagen,to complain,verb
+zacht,soft,adjective
+aap,monkey,noun
+dringend,urgent,adjective
+teruggaan,to return,verb
+eisen,to demand,verb
+stijl,style,noun
+rand,edge,noun
+romantisch,romantic,adjective
+hersens,brain,noun
+leveren,to supply,verb
+hof,court,noun
+schaduw,shadow,noun
+kasteel,castle,noun
+dertig,thirty,numeral
+branden,to burn,verb
+resultaat,result,noun
+constant,constant,adjective
+waarbij,in which,adverb
+wanhopig,desperate,adjective
+winnaar,winner,noun
+merken,to notice,verb
+ongerust,anxious,adjective
+fiets,bicycle,noun
+vocht,moisture; liquid,noun
+opruimen,to tidy up,verb
+daaraan,thereto,adverb
+gsm,mobile phone,noun
+overeenkomst,agreement,noun
+schilderij,painting,noun
+middernacht,midnight,noun
+brein,brain,noun
+vervolgens,then,adverb
+fabriek,factory,noun
+geschikt,suitable,adjective
+ontspannen,to relax,verb
+apparaat,device,noun
+storen,to disturb,verb
+handelen,to act,verb
+dwingen,to force,verb
+optie,option,noun
+slang,snake; hose,noun
+student,student,noun
+opdagen,to turn up,verb
+volkomen,completely,adverb
+duisternis,darkness,noun
+schouder,shoulder,noun
+dwaas,foolish,adjective
+bereik,reach,noun
+verdrietig,sad,adjective
+wond,wound,noun
+campagne,campaign,noun
+dinsdag,Tuesday,noun
+verbinding,connection,noun
+meegaan,to go (along) with,verb
+nieuwsgierig,curious,adjective
+helder,clear,adjective
+omlaag,down,adverb
+oosten,east,noun
+namelijk,namely,adverb
+schande,"shame, disgrace",noun
+gewicht,weight,noun
+vet,fat,noun; adjective
+geschenk,gift,noun
+negeren,to ignore,verb
+justitie,justice,noun
+sneeuw,snow,noun
+zand,sand,noun
+sport,sport,noun
+versie,version,noun
+as,axis; ash,noun
+illegaal,illegal,adjective
+varken,pig,noun
+prettig,nice,adjective
+donderdag,Thursday,noun
+bovenop,on top,adverb
+hout,wood,noun
+sindsdien,since,adverb
+merk,brand,noun
+truc,trick,noun
+planten,to plant,verb
+wegen,to weigh,verb
+pen,pen,noun
+aanwezigheid,presence,noun
+stemming,vote; mood,noun
+gedurende,during,preposition
+duwen,to push,verb
+tip,tip,noun
+opeten,to eat,verb
+beloning,reward,noun
+dapper,brave,adjective
+heleboel,a lot,noun
+beschikbaar,available,adjective
+bezorgen,to give,verb
+hek,fence,noun
+golf,wave,noun
+café,"café, pub",noun
+suiker,sugar,noun
+gevoelig,sensitive,adjective
+gras,grass,noun
+filmen,to film,verb
+tunnel,tunnel,noun
+verstandig,wise,adjective
+organisatie,organization,noun
+voorgoed,permanently,adverb
+doorbrengen,to spend,verb
+puur,pure,adjective
+lading,load,noun
+inclusief,including,adverb
+interview,interview,noun
+middel,means,noun
+geboorte,birth,noun
+nicht,"niece, cousin",noun
+podium,stage,noun
+effect,effect; share,noun
+houding,attitude,noun
+vijftien,fifteen,numeral
+veroorzaken,to cause,verb
+verpleegster,nurse,noun
+bibliotheek,library,noun
+beloven,to promise,verb
+schrijver,writer,noun
+identificeren,to identify,verb
+hut,hut,noun
+volgend,next,adjective
+beroemd,famous,adjective
+masker,mask,noun
+scherp,sharp,adjective
+trainen,to train,verb
+kampioen,champion,noun
+oproep,call,noun
+achterin,in the back,adverb
+helikopter,helicopter,noun
+vies,dirty,adjective
+uitgaan,to go out,verb
+weleens,"sometimes, ever",adverb
+benzine,petrol,noun
+keizer,emperor,noun
+voeden,to feed,verb
+studio,studio,noun
+uitnodiging,invitation,noun
+ketting,chain,noun
+schitterend,brilliant,adjective
+zekerheid,certainty,noun
+museum,museum,noun
+handtekening,signature,noun
+bevrijden,to free,verb
+rechtszaak,trial,noun
+kopie,copy,noun
+expert,expert,noun
+zegen,blessing,noun
+rommel,clutter,noun
+daarbuiten,outside,adverb
+opleiding,training,noun
+live,live,adjective
+roze,pink,adjective
+flauw,weak,adjective
+gewoonlijk,usually,adverb
+pech,bad luck,noun
+grootvader,grandfather,noun
+junior,junior,noun
+voorzitter,"chairman, chair",noun
+bodem,bottom,noun
+opname,"shot, recording",noun
+herkennen,to recognize,verb
+pols,wrist,noun
+behoefte,need,noun
+oorzaak,cause,noun
+danken,"to thank, to owe",verb
+rat,rat,noun
+weglopen,"to walk away, to run away",verb
+medisch,medical,adjective
+gelegenheid,opportunity,noun
+grenzen,to border,verb
+achteren,back,adverb
+bijeenkomst,meeting,noun
+uitdaging,challenge,noun
+onderhandelen,to negotiate,verb
+overvallen,"to raid, to assault",verb
+slagen,to succeed,verb
+triest,sad,adjective
+kruis,cross,noun
+technisch,technical,adjective
+positief,positive,adjective
+ogenblik,moment,noun
+droog,dry,adjective
+maaltijd,meal,noun
+fantasie,fantasy,noun
+aanpakken,to tackle,verb
+namens,on behalf of,preposition
+stress,stress,noun
+bijbel,bible,noun
+studie,study,noun
+ofwel,or,conjunction
+schema,scheme,noun
+vers,verse; fresh,noun; adjective
+overnemen,to take over,verb
+waarderen,to appreciate,verb
+groots,"grand, ambitious",adjective
+eventjes,quickly,adverb
+staart,tail,noun
+ondervragen,"to interrogate, to question",verb
+schedel,skull,noun
+tijdelijk,temporary,adjective
+klinken,to sound,verb
+morgenavond,tomorrow,adverb
+aanslag,attack,noun
+proef,test,noun
+kennelijk,obviously,adverb
+ontstaan,to start,verb
+soep,soup,noun
+nul,zero,numeral
+oordeel,judgement,noun
+hoofdpijn,headache,noun
+hieruit,from this,adverb
+blazen,to blow,verb
+fase,phase,noun
+pijnlijk,painful,adjective
+bot,bone,noun
+ei,egg,noun
+chaos,chaos,noun
+tekst,text,noun
+scène,scene,noun
+uitzicht,view,noun
+vooruitgang,progress,noun
+e-mail,e-mail,noun
+mei,May,noun
+dodelijk,lethal,adjective
+bestellen,to order,verb
+plassen,to have a pee,verb
+affaire,affair,noun
+sigaret,cigarette,noun
+verzinnen,to invent,verb
+vat,barrel; grip,noun
+verspreiden,to spread,verb
+vullen,to fill,verb
+doodgaan,to die,verb
+realiteit,reality,noun
+vermogen,power; fortune,noun
+diegene,"he, she, those who",pronoun
+telkens,each time,adverb
+promotie,promotion,noun
+dominee,vicar,noun
+bekennen,to confess,verb
+patroon,pattern,noun
+aanwijzing,"sign, indication",noun
+koninkrijk,kingdom,noun
+zenuwachtig,nervous,adjective
+chinees,Chinese,adjective
+uitvoeren,to perform,verb
+vrachtwagen,lorry,noun
+tank,(fuel) tank; tank (army vehicle),noun
+vanzelf,automatically,adverb
+verbranden,to burn,verb
+klasse,class,noun
+onbekend,unknown,adjective
+humor,humour,noun
+koorts,fever,noun
+theater,theatre,noun
+overheen,"across, over",adverb
+ingang,entrance,noun
+stabiel,stable,adjective
+psychiater,psychiatrist,noun
+datum,date,noun
+correct,correct,adjective
+nood,distress,noun
+woning,house,noun
+netwerk,network,noun
+info,information,noun
+periode,period,noun
+doorlopen,to keep on walking; to go through,verb
+achtergrond,background,noun
+dubbel,double,adjective
+hartstikke,terribly,adverb
+schuur,"barn, shed",noun
+achterkant,back,noun
+schudden,to shake,verb
+kwetsen,to hurt,verb
+negatief,negative,adjective
+arrestatie,arrest,noun
+communicatie,communication,noun
+uitmaken,to decide; to break up,verb
+hierbij,"hereby, with this",adverb
+allang,a long time ago,adverb
+langskomen,"to pass by, to come round",verb
+trappen,to kick; to cycle,verb
+daad,act,noun
+bevriend,friendly,adjective
+knop,button,noun
+geraken,to get,verb
+creëren,to create,verb
+beslag,batter; fittings,noun
+afschuwelijk,horrible,adjective
+diefstal,theft,noun
+proeven,to taste,verb
+grijpen,to grab,verb
+oppakken,to arrest,verb
+terugtrekken,to withdraw,verb
+applaus,applause,noun
+zoenen,to kiss,verb
+toren,tower,noun
+eigendom,property,noun
+loslaten,"to let go, to release",verb
+vijftig,fifty,numeral
+voorbereiden,to prepare,verb
+zone,zone,noun
+portemonnee,wallet,noun
+gebrek,lack,noun
+ruilen,to exchange,verb
+aantrekkelijk,attractive,adjective
+riskeren,to risk,verb
+weghalen,to remove,verb
+kandidaat,candidate,noun
+passie,passion,noun
+serie,series,noun
+status,status,noun
+voorzien,to provide,verb
+rit,ride,noun
+discussie,discussion,noun
+medicijn,"drug, medicine",noun
+rijbewijs,driving licence,noun
+televisie,television,noun
+ministerie,ministry,noun
+krankzinnig,insane,adjective
+populair,popular,adjective
+verzekering,insurance,noun
+koelkast,refrigerator,noun
+pest,plague,noun
+nut,use,noun
+overgeven,to surrender; to vomit,verb
+euro,euro,noun
+incident,incident,noun
+mijzelf,myself,pronoun
+commentaar,comment,noun
+ervaren,to experience,verb
+vak,"field, profession",noun
+dorst,thirst,noun
+koe,cow,noun
+tenslotte,after all,adverb
+vandaar,hence,adverb
+titel,title,noun
+privacy,privacy,noun
+dagboek,diary,noun
+speelgoed,toys,noun
+hol,hole; hollow,noun; adjective
+bewustzijn,awareness,noun
+vlag,flag,noun
+rollen,to roll,verb
+gespannen,tense,adjective
+terugkeren,to return,verb
+crisis,crisis,noun
+zoektocht,search,noun
+emotioneel,emotional,adjective
+overkant,other side,noun
+greep,grab,noun
+premier,prime minister,noun
+rechtstreeks,direct,adjective
+avontuur,adventure,noun
+weigeren,to refuse,verb
+glimlach,smile,noun
+roman,novel,noun
+ras,"race, breed",noun
+amerikaan,American,noun
+plat,flat,adjective
+goedkoop,cheap,adjective
+strak,tight,adjective
+spanning,tension,noun
+inbraak,burglary,noun
+karakter,character,noun
+opzet,"planning, design; intention",noun
+college,lecture,noun
+verlegen,shy,adjective
+paspoort,passport,noun
+toestaan,to allow,verb
+juni,June,noun
+apart,separate,adjective
+snoep,sweets,noun
+uitschakelen,to eliminate,verb
+voertuig,vehicle,noun
+september,September,noun
+link,link,noun
+agenda,"diary, agenda",noun
+nazi,Nazi,noun
+nuttig,useful,adjective
+uitslag,result,noun
+zout,salt,noun
+afval,waste,noun
+temperatuur,temperature,noun
+ongelukkig,unhappy,adjective
+tijdstip,(point of/in) time,noun
+drukken,to print,verb
+snappen,to understand,verb
+erdoor,through it,adverb
+betekenis,meaning,noun
+aard,nature,noun
+gevolg,result,noun
+moedig,brave,adjective
+loon,wage,noun
+daarboven,above it,adverb
+woensdag,Wednesday,noun
+handig,handy,adjective
+journalist,journalist,noun
+wennen,to get used to,verb
+ambassadeur,ambassador,noun
+acteur,actor,noun
+schoonmaken,to clean,verb
+snelweg,motorway,noun
+plastic,plastic,adjective
+experiment,experiment,noun
+gemak,ease,noun
+long,lung,noun
+tweeling,twins,noun
+favoriet,favourite,noun; adjective
+heten,to be called,verb
+kooi,cage,noun
+beheersen,to command,verb
+concert,concert,noun
+vermijden,to avoid,verb
+kwetsbaar,vulnerable,adjective
+kleuren,to colour,verb
+straffen,to punish,verb
+bestuur,board,noun
+augustus,August,noun
+centimeter,centimetre,noun
+juli,July,noun
+zender,channel,noun
+wreed,cruel,adjective
+profiel,profile,noun
+symbool,symbol,noun
+traditie,tradition,noun
+massa,mass,noun
+ontkennen,to deny,verb
+verkeer,traffic,noun
+knie,knee,noun
+heuvel,hill,noun
+benieuwd,curious,adjective
+aangeven,to hand,verb
+uitkomen,to come out,verb
+glazen,glass,adjective
+hitte,heat,noun
+set,set,noun
+ton,"barrel; 1000 kilo; 100,000 euro",noun
+chocolade,chocolate,noun
+brandstof,fuel,noun
+verf,paint,noun
+paleis,palace,noun
+werkelijkheid,reality,noun
+toespraak,speech,noun
+recept,recipe,noun
+enthousiast,enthusiastic,adjective
+scherm,screen,noun
+actief,active,adjective
+politieagent,police officer,noun
+lokken,to lure,verb
+oefening,exercise,noun
+varen,to sail,verb
+commissie,committee,noun
